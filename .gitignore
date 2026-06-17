@@ -1,0 +1,13 @@
+main
+generator
+checker
+pmain
+ompmain
+cudamain
+
+*.o
+obj
+
+output
+
+intermediate_*.ppm
